@@ -1,6 +1,6 @@
 ### moVee
 
-**Proje Tanımı:** moVee web sitesi, kullanıcılar tarafından çeşitli gündem hakkındaki konuların herkesin fikrini özgürce dile getireceği bir platformdur. Anonim olarak dile getirilen görüşler insanlar tarafından okunabilmesi için bir web sitesi geliştiriyoruz.
+**Proje Tanımı:** moVee web sitesi, kullanıcılar tarafından çeşitli gündem hakkındaki konuların herkesin fikrini özgürce dile getireceği bir platformdur. Anonim olarak dile getirilen görüşleri insanlar tarafından okunabilmesi için bir web sitesi geliştiriyoruz.
 
 Bir konu hakkında fikriniz var ve bu konu hakkında fikirlerinizi başka insanlara aktarmak isterseniz bu site tam size göre. Eğer ki fikirlerinizi özgürce dile getirmekten yana bir çekinceniz varsa bunu anlayışla karşılarız. moVee de anonim olarak fikirlerinizi beyan edebilirsiniz. 
 
