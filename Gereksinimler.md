@@ -1,3 +1,4 @@
+# Gereksinimler
 Giriş yapma(Erkan Mert Güngör)<br>
 Kayıt Olma(Erkan Mert Güngör)<br>
 Başlık, #entry, @yazar arama(Erkan Mert Güngör)<br>
@@ -21,3 +22,9 @@ Favorileri görüntüleme(Eyüp Erbeyin)<br>
 Profil fotoğrafı ayarlama(Eyüp Erbeyin)<br>
 Profil fotoğrafı silme(Eyüp Erbeyin)<br>
 Entry beğenme/beğenmeme(Eyüp Erbeyin)<br>
+
+# Gereksinim Dağılımı
+
+1. [Muhammet Ömer Taşkın'ın Gereksinimleri](https://github.com/SDU-Bilgisayar-Muhendisligi/movee/wiki/Muhammet-Ömer-Taşkın'ın-Gereksinimleri)
+2. [Erkan Mert Güngör'ün Gereksinimleri](https://github.com/SDU-Bilgisayar-Muhendisligi/movee/wiki/Erkan-Mert-Güngör'ün-Gereksinimleri)
+3. [Volkan Ekici'nin Gereksinimleri](https://github.com/SDU-Bilgisayar-Muhendisligi/movee/wiki/Volkan-ekici'nin-gereksinimleri)
