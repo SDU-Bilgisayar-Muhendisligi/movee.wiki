@@ -13,3 +13,7 @@ Aklınızı kurcalayan bir konu mu var? moVee tam size göre. Birçok kullanıc�
 **Grup Adı:** moVee
 
 **Proje Ekibi:** Erkan Mert Güngör, Eyüp Erbeyin, Muhammet Ömer Taşkın, Volkan Ekici
+
+
+1. [Proje Planı](https://github.com/SDU-Bilgisayar-Muhendisligi/movee/wiki/Proje-Planı)
+2. [Gereksinimler](https://github.com/SDU-Bilgisayar-Muhendisligi/movee/wiki/Gereksinimler)
