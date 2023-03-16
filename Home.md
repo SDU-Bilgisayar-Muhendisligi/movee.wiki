@@ -8,7 +8,7 @@ Aklınızı kurcalayan bir konu mu var? mooVe tam size göre. Bir çok kullanıc
 
 Proje Kategorisi: Katılımcı Sözlük
 
-Referans Uygulama : eksisozluk.com
+Referans Uygulama : [eksisozluk.com](https://eksisozluk.com)
 
 Grup Adı: moVee
 
