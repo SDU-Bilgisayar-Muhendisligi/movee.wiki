@@ -28,3 +28,4 @@ Entry beğenme/beğenmeme(Eyüp Erbeyin)<br>
 1. [Muhammet Ömer Taşkın'ın Gereksinimleri](https://github.com/SDU-Bilgisayar-Muhendisligi/movee/wiki/Muhammet-Ömer-Taşkın'ın-Gereksinimleri)
 2. [Erkan Mert Güngör'ün Gereksinimleri](https://github.com/SDU-Bilgisayar-Muhendisligi/movee/wiki/Erkan-Mert-Güngör'ün-Gereksinimleri)
 3. [Volkan Ekici'nin Gereksinimleri](https://github.com/SDU-Bilgisayar-Muhendisligi/movee/wiki/Volkan-ekici'nin-gereksinimleri)
+4. [Eyüp Erbeyin'in Gereksinimleri](https://github.com/SDU-Bilgisayar-Muhendisligi/movee/wiki/Eyüp-Erbeyinin-Gereksinimleri)
