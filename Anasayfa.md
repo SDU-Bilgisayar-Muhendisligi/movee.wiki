@@ -17,3 +17,6 @@ Aklınızı kurcalayan bir konu mu var? moVee tam size göre. Birçok kullanıc�
 
 1. [Proje Planı](https://github.com/SDU-Bilgisayar-Muhendisligi/movee/wiki/Proje-Planı)
 2. [Gereksinimler](https://github.com/SDU-Bilgisayar-Muhendisligi/movee/wiki/Gereksinimler)
+3. [Durum Diyagramı](https://github.com/SDU-Bilgisayar-Muhendisligi/movee/wiki/Durum-Diyagramı)
+4. [Durum Senaryoları](https://github.com/SDU-Bilgisayar-Muhendisligi/movee/wiki/Durum-Senaryoları)
+5. [Veritabanı Diyagramı](https://github.com/SDU-Bilgisayar-Muhendisligi/movee/wiki/Veritabanı-Diyagramı)
