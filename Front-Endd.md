@@ -1,0 +1,1 @@
+Sitemize aşağıdaki linkten erişebilirsiniz 
