@@ -1,14 +1,19 @@
 ### ****Frontend Çatısı: Vue.js****
 
-Erkan Mert Güngör Tasarımları
+
+***
+
+
+`Erkan Mert Güngör Tasarımları`
 * Giriş Yapma
 * Kayıt Olma
 * Başlık,entry,@yazar arama
 * Detaylı arama
 * Profilin görüntülenmesi
 
+***
 
-Muhammet Ömer Taşkın Tasarımları
+`Muhammet Ömer Taşkın Tasarımları`
 * Entry Girme
 * Entry Düzenleme
 * Entry Silme
@@ -16,8 +21,9 @@ Muhammet Ömer Taşkın Tasarımları
 * Profil Düzenleme
 * Mesaj Atma
 
+***
 
-Volkan Ekici Tasarımları
+`Volkan Ekici Tasarımları`
 * Kategoriye göre başlıklar
 * Çıkış Yapma
 * Şifremi Unuttum
@@ -25,7 +31,10 @@ Volkan Ekici Tasarımları
 * Kullanıcıyı engelleme
 
 
-Eyüp Erbeyin Tasarımları
+***
+
+
+`Eyüp Erbeyin Tasarımları`
 * Girilen entryleri listeleme
 * Favorileri görüntüleme
 * Profil fotoğrafı ayarlama
