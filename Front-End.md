@@ -1,6 +1,6 @@
 Aşağıdaki linkten siteye ulaşabilirsiniz.
 
-[Movee](https://main--jolly-ganache-e07182.netlify.app/kesfet)
+[Movee](https://main--boisterous-nougat-b2b949.netlify.app/kesfet)
 
 ****Frontend Çatısı: Vue.js****
 
