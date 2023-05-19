@@ -1,6 +1,6 @@
 Aşağıdaki linkten siteye ulaşabilirsiniz.
 
-[Movee](https://main--aesthetic-moxie-ff9792.netlify.app/kesfet)
+[Movee](https://main--kaleidoscopic-sunshine-4d8a8d.netlify.app/kesfet)
 
 ****Frontend Çatısı: Vue.js****
 
