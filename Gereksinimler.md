@@ -5,23 +5,23 @@ Başlık, #entry, @yazar arama(Erkan Mert Güngör)<br>
 Detaylı arama(Erkan Mert Güngör)<br>
 Profilin görüntülenmesi(Erkan Mert Güngör)<br>
 
-Entry girme(Muhammet Ömer Taşkın)<br>
-Entry düzenleme(Muhammet Ömer Taşkın)<br>
+Soru sorma(Muhammet Ömer Taşkın)<br>
+Keşfet listeleme(Muhammet Ömer Taşkın)<br>
 Entry silme(Muhammet Ömer Taşkın)<br>
 Profil düzenleme(Muhammet Ömer Taşkın)<br>
-Mesaj atma(Muhammet Ömer Taşkın)<br>
+En çok arananları listeleme(Muhammet Ömer Taşkın)<br>
 
-Kategoriye göre başlıklar(siyaset,teknoloji,vs.)(Volkan Ekici)<br>
+Kategoriye göre başlıklar(Volkan Ekici)<br>
 Çıkış yapma(Volkan Ekici)<br>
 Şifremi unuttum(Volkan Ekici)<br>
 Kullanıcı takip etme(Volkan Ekici)<br>
 Kullanıcıyı engelleme(Volkan Ekici)<br>
 
-Girilen entryleri listeleme(Eyüp Erbeyin)<br>
+Haberleri Listeleme(Eyüp Erbeyin)<br>
 Favorileri görüntüleme(Eyüp Erbeyin)<br>
 Profil fotoğrafı ayarlama(Eyüp Erbeyin)<br>
 Profil fotoğrafı silme(Eyüp Erbeyin)<br>
-Entry beğenme/beğenmeme(Eyüp Erbeyin)<br>
+Cevaplananları puanlama(Eyüp Erbeyin)<br>
 
 # Gereksinim Dağılımı
 
