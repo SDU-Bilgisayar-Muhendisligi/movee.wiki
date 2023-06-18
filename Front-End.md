@@ -18,12 +18,11 @@ Aşağıdaki linkten siteye ulaşabilirsiniz.
 ***
 
 `Muhammet Ömer Taşkın Tasarımları`
-* Entry Girme
-* Entry Düzenleme
+* Soru Sorma
+* Keşfet Düzenleme
 * Entry Silme
-* Profilin Düzenlenmesi
 * Profil Düzenleme
-* Mesaj Atma
+* En çok arananları listeleme
 
 ***
 
@@ -39,8 +38,8 @@ Aşağıdaki linkten siteye ulaşabilirsiniz.
 
 
 `Eyüp Erbeyin Tasarımları`
-* Girilen entryleri listeleme
+* Haberleri listeleme
 * Favorileri görüntüleme
 * Profil fotoğrafı ayarlama
 * Profil fotoğrafı silme
-* Entry beğenme/beğenmeme
+* Cevaplananları puanlama
